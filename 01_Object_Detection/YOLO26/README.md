@@ -1,0 +1,66 @@
+# YOLO26 — Laboratorio 01: detección de objetos
+
+## Objetivo
+Entrenar y evaluar YOLO26n mediante *transfer learning* para detectar personas, equipos de protección personal (EPP) y carretillas elevadoras en imágenes de entornos industriales y de construcción.
+
+## Entorno
+- Google Colab Pro con GPU.
+- Python + PyTorch + Ultralytics.
+- Google Drive para dataset, checkpoints y resultados.
+
+## Dataset
+**Ultralytics Construction-PPE**  
+Documentación: https://docs.ultralytics.com/datasets/detect/construction-ppe  
+Licencia de imágenes y anotaciones: **CC BY 4.0**.  
+Atribución: Ultralytics Construction-PPE Dataset, Ultralytics team, November 2026, CC BY 4.0.
+
+La versión base documentada contiene 1,000 imágenes (800 train, 200 validation), 12 clases y no incluye un test split independiente. El conjunto combina imágenes recopiladas y generadas. Consulta la documentación para los detalles y actualizaciones del dataset.
+
+## Clases
+| ID | Clase | Descripción |
+|---:|---|---|
+| 0 | helmet | Casco |
+| 1 | gloves | Guantes |
+| 2 | vest | Chaleco de alta visibilidad |
+| 3 | boots | Calzado de protección |
+| 4 | goggles | Gafas de protección |
+| 5 | Person | Persona |
+| 6 | no_helmet | Cabeza visible sin casco |
+| 7 | no_goggle | Zona de ojos sin gafas |
+| 8 | no_gloves | Mano sin guante |
+| 9 | no_boots | Pie sin calzado de protección |
+| 10 | forklift | Carretilla elevadora |
+| 11 | no_vest | Torso sin prenda de alta visibilidad |
+
+## Ejecución
+1. Abre el notebook en Google Colab.
+2. Selecciona una GPU en **Entorno de ejecución → Cambiar tipo de entorno de ejecución**.
+3. Ejecuta las celdas en orden y autoriza Google Drive.
+4. El notebook descarga el dataset una vez y conserva el ZIP en Drive.
+5. Los pesos, curvas, predicciones y resumen se guardan en Drive bajo `Computer-Vision/01_Object_Detection/YOLO26/`.
+
+## Configuración inicial
+- Modelo: `yolo26n.pt`
+- Épocas: 40 (con parada anticipada)
+- Resolución: 640
+- Batch: autoajustado cuando hay GPU
+
+Los resultados dependerán de la GPU asignada y de la ejecución. No se deben asumir métricas antes de entrenar.
+
+## Métricas
+Se reportan Precision, Recall, mAP@50 y mAP@50–95. Revisa también las métricas por clase, la matriz de confusión y los ejemplos visuales.
+
+## Limitaciones
+- No existe un conjunto de prueba independiente en la versión descrita.
+- Las imágenes generadas pueden introducir diferencias respecto a cámaras reales.
+- El rendimiento debe comprobarse con datos representativos del entorno final.
+- La detección automática de EPP es una ayuda y no debe sustituir la supervisión ni los procedimientos de seguridad.
+
+## Licencia del modelo
+YOLO26 se distribuye bajo las condiciones de Ultralytics AGPL-3.0 o licencia Enterprise. Revisa https://www.ultralytics.com/license antes de integrar el modelo en productos, servicios o herramientas privadas/comerciales. La licencia CC BY 4.0 del dataset no cambia la licencia del modelo.
+
+## Referencias
+- YOLO26: https://docs.ultralytics.com/models/yolo26
+- Entrenamiento: https://docs.ultralytics.com/modes/train
+- Dataset: https://docs.ultralytics.com/datasets/detect/construction-ppe
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
