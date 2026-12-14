@@ -1,5 +1,7 @@
 # YOLO26 — Laboratorio 01: detección de objetos
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26_Object_Detection_Lab01.ipynb)
+
 ## Objetivo
 Entrenar y evaluar YOLO26n mediante *transfer learning* para detectar personas, equipos de protección personal (EPP) y carretillas elevadoras en imágenes de entornos industriales y de construcción.
 
@@ -47,6 +49,18 @@ La documentación actual describe 1,000 imágenes (800 train, 200 validation), 1
 
 Los resultados dependerán de la GPU asignada y de la ejecución. No se deben asumir métricas antes de entrenar.
 
+## Material de prueba (imágenes y video propios o externos)
+
+El notebook (etapas 11 y 11b) lee `outputs/test_media/images/` y `outputs/test_media/videos/` en Drive. Usa material **distinto al dataset de entrenamiento**; si usas fotos de Construction-PPE o derivados, el modelo ya las vio y la prueba no es válida.
+
+Fuentes gratuitas sugeridas (búsquedas en Pexels, **Pexels License**: uso libre; revisa siempre la licencia de cada archivo antes de redistribuirlo y no lo subas al repositorio):
+
+- Fotos: <https://www.pexels.com/search/construction%20workers%20safety%20gear/>
+- Videos: <https://www.pexels.com/search/videos/construction%20workers%20hard%20hats/> y <https://www.pexels.com/search/videos/forklift/>
+
+Casos recomendados: EPP completo, persona sin casco o sin chaleco, escena lejana, poca luz, montacargas. Registra en tus conclusiones qué falló y en qué condiciones. Los archivos de prueba **no** se versionan en GitHub.
+
+Nota: con `RETRAIN = False` (por defecto) el notebook reutiliza `best.pt` si ya existe en Drive y no reentrena; pon `True` para entrenar de nuevo.
 ## Métricas
 Se reportan Precision, Recall, mAP@50 y mAP@50–95. Revisa también las métricas por clase, la matriz de confusión y los ejemplos visuales.
 
