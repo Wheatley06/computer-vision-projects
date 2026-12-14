@@ -27,6 +27,11 @@ Laboratorio práctico de Computer Vision con Python y Google Colab Pro.
 | `07_Object_Tracking` | Seguimiento de objetos |
 | `08_Integrated_Projects` | Soluciones que integran varias técnicas |
 
+## Notebooks (abrir en Colab)
+| Laboratorio | Modelo | Abrir |
+|---|---|---|
+| 01 — Detección de EPP | YOLO26 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26_Object_Detection_Lab01.ipynb) |
+
 ## Convenciones
 Cada implementación tendrá, cuando corresponda:
 - Notebook ejecutable en Google Colab.
