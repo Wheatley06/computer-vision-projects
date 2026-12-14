@@ -1,5 +1,7 @@
 # YOLO26 — Laboratorio 01: detección de objetos
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26_Object_Detection_Lab01.ipynb)
+
 ## Objetivo
 Entrenar y evaluar YOLO26n mediante *transfer learning* para detectar personas, equipos de protección personal (EPP) y carretillas elevadoras en imágenes de entornos industriales y de construcción.
 
