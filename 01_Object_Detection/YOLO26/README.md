@@ -12,9 +12,9 @@ Entrenar y evaluar YOLO26n mediante *transfer learning* para detectar personas, 
 **Ultralytics Construction-PPE**  
 Documentación: https://docs.ultralytics.com/datasets/detect/construction-ppe  
 Licencia de imágenes y anotaciones: **CC BY 4.0**.  
-Atribución: Ultralytics Construction-PPE Dataset, Ultralytics team, November 2026, CC BY 4.0.
+Atribución sugerida: Ultralytics Construction-PPE Dataset, Ultralytics team, November 2026, CC BY 4.0 (confirmar en la documentación según la versión descargada).
 
-La versión base documentada contiene 1,000 imágenes (800 train, 200 validation), 12 clases y no incluye un test split independiente. El conjunto combina imágenes recopiladas y generadas. Consulta la documentación para los detalles y actualizaciones del dataset.
+La documentación actual describe 1,000 imágenes (800 train, 200 validation), 12 clases y sin test split independiente. **Ojo:** versiones anteriores del mismo dataset (1,416 imágenes con split de test, 11 clases y licencia indicada como AGPL-3.0) comparten la misma URL de descarga. El notebook lee el `data.yaml` real, cuenta imágenes por split y usa test solo si existe. Anota en tus resultados qué versión descargaste y verifica la licencia vigente en la página oficial.
 
 ## Clases
 | ID | Clase | Descripción |
@@ -51,7 +51,7 @@ Los resultados dependerán de la GPU asignada y de la ejecución. No se deben as
 Se reportan Precision, Recall, mAP@50 y mAP@50–95. Revisa también las métricas por clase, la matriz de confusión y los ejemplos visuales.
 
 ## Limitaciones
-- No existe un conjunto de prueba independiente en la versión descrita.
+- Según la versión descargada puede no existir un conjunto de prueba independiente; en ese caso las métricas de validación son optimistas.
 - Las imágenes generadas pueden introducir diferencias respecto a cámaras reales.
 - El rendimiento debe comprobarse con datos representativos del entorno final.
 - La detección automática de EPP es una ayuda y no debe sustituir la supervisión ni los procedimientos de seguridad.
