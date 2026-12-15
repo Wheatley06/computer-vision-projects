@@ -64,6 +64,23 @@ Nota: con `RETRAIN = False` (por defecto) el notebook reutiliza `best.pt` si ya 
 ## Métricas
 Se reportan Precision, Recall, mAP@50 y mAP@50–95. Revisa también las métricas por clase, la matriz de confusión y los ejemplos visuales.
 
+### Resultados registrados (`lab01_summary.json` — 2026-12-15)
+- **Entorno ejecutado:** Google Colab · GPU `Tesla T4` · PyTorch `2.14.1+cu130` · Ultralytics `8.4.239`
+- **Dataset confirmado:** versión de **12 clases**, sin split de test (`split_test: false`)
+- **Métricas en validación (`best.pt`, `imgsz=640`, 40 épocas):**
+  - **Precision:** `0.856`
+  - **Recall:** `0.672`
+  - **mAP@50:** `0.736`
+  - **mAP@50–95:** `0.524`
+
+### Observaciones en material externo (video e imágenes de Pexels)
+- **Aciertos:** buena detección en objetos despejados y cercanos (`Person`, `vest`, `helmet` visibles).
+- **Falsos negativos por oclusión:** en video, cuando un elemento queda parcialmente tapado (p. ej., un casco cubierto por una herramienta al hombro), el modelo deja de detectarlo. Coincide con un `Recall` de `0.672` (~33% de omisiones en objetos difíciles).
+- **Falsos positivos puntuales:** detecciones erróneas de baja/media confianza en detalles ambiguos (p. ej., `goggles` con `0.47` sobre la cinta trasera de un casco).
+- **Sin memoria temporal:** `predict()` evalúa cada fotograma de forma independiente, por lo que una oclusión breve provoca pérdida inmediata de la caja hasta que el objeto vuelve a verse completo.
+
+*(Las conclusiones finales y el análisis por clase quedan pendientes de completar por el autor).*
+
 ## Limitaciones
 - Según la versión descargada puede no existir un conjunto de prueba independiente; en ese caso las métricas de validación son optimistas.
 - Las imágenes generadas pueden introducir diferencias respecto a cámaras reales.
