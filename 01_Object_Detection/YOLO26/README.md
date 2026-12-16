@@ -103,6 +103,6 @@ YOLO26 se distribuye bajo las condiciones de Ultralytics AGPL-3.0 o licencia Ent
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26s_SH17_Lab01b.ipynb)
 
 - **Objetivo:** evaluar el impacto de escalar a **`yolo26s.pt`** (variante *Small*) y a un dataset ~8× más grande (**SH17**, ~8,099 imágenes, 17 clases) sobre los mismos videos e imágenes externas en `outputs/test_media/`.
-- **Dataset:** `mughees/sh17-dataset-for-ppe-detection` (Kaggle) — requiere configurar `KAGGLE_USERNAME` y `KAGGLE_KEY` en **Colab Secrets** (nunca en el repositorio).
+- **Dataset:** `mugheesahmad/sh17-dataset-for-ppe-detection` (Kaggle) — requiere configurar `KAGGLE_USERNAME` y `KAGGLE_KEY` en **Colab Secrets** (nunca en el repositorio).
 - **Licencia del dataset:** orientado a educación, investigación y entrenamiento ML con imágenes provenientes de Pexels; verificar términos antes de uso comercial.
 - **Resultados:** pendientes de ejecución en Colab (`lab01b_summary.json`).
