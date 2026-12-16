@@ -30,7 +30,8 @@ Laboratorio práctico de Computer Vision con Python y Google Colab Pro.
 ## Notebooks (abrir en Colab)
 | Laboratorio | Modelo | Abrir |
 |---|---|---|
-| 01 — Detección de EPP | YOLO26 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26_Object_Detection_Lab01.ipynb) |
+| 01 — Detección de EPP | YOLO26n (Construction-PPE) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26_Object_Detection_Lab01.ipynb) |
+| 01b — Escalado de EPP (más datos + modelo Small) | YOLO26s (SH17) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wheatley06/computer-vision-projects/blob/main/01_Object_Detection/YOLO26/YOLO26s_SH17_Lab01b.ipynb) |
 
 ## Convenciones
 Cada implementación tendrá, cuando corresponda:
